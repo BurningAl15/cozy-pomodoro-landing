@@ -20,9 +20,9 @@ Marketing landing page for the **Cozy Pomodoro** iOS/Android app.
 
 ## Product and release copy
 
-The homepage's 1.5.0 section is localized in `locales/productContent.ts`. It is intentionally labeled **Coming Soon** until the release is publicly available. Build 64 is currently Android internal testing; do not describe it as a production release before both stores are verified.
+Cozy Pomodoro 1.5.0 is publicly available on Android and iOS, as confirmed by the product owner on 2026-11-09. The homepage's localized release section is maintained in `locales/productContent.ts`; its badges must describe the release as available, never as coming soon.
 
-The 1.5.0 copy covers iOS Live Activities, focus widgets, iOS music resume behavior, and the Android widget reliability fix. Android widget 64 passed emulator validation; physical-device confirmation is still pending. Keep this caveat in mind when preparing public campaigns.
+Version 1.5.0 includes iOS Live Activities and home-screen widgets for Android and iOS, along with iOS focus-music resume behavior and Android widget reliability fixes. Before changing public availability claims, confirm them with the owner; do not reuse this README's former internal-testing status.
 
 ## Pages
 
