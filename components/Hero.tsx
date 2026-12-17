@@ -66,7 +66,7 @@ export default function Hero() {
                         <StoreButton platform="ios" />
                     </div>
                     <div style={{ marginTop: '24px' }}>
-                        <a href="#theme-pack" className="nav-link" style={{ fontSize: '0.95rem', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--primary-color)' }}>
+                        <a href="#theme-pack" className="nav-link" style={{ fontSize: '0.95rem', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: '6px', color: 'var(--primary-color)' }}>
                             {t('cta_explore')} <span aria-hidden="true">→</span>
                         </a>
                     </div>

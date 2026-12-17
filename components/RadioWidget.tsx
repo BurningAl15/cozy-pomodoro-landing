@@ -1,8 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 
 const TRACKS = [
-    { name: "Coffee Lofi", artist: "delosound", url: "assets/music/track1.mp3" },
-    { name: "Lofi Study", artist: "fassounds", url: "assets/music/track2.mp3" }
+    { name: "Coffee Lofi", artist: "delosound", url: "/assets/music/track1.mp3" },
+    { name: "Lofi Study", artist: "fassounds", url: "/assets/music/track2.mp3" }
 ];
 
 export default function RadioWidget() {
@@ -24,10 +24,16 @@ export default function RadioWidget() {
 
         if (isPlaying) {
             audioRef.current.pause();
+            setIsPlaying(false);
         } else {
-            audioRef.current.play().catch(e => console.error("Audio play failed", e));
+            audioRef.current
+                .play()
+                .then(() => setIsPlaying(true))
+                .catch(e => {
+                    console.error("Audio play failed", e);
+                    setIsPlaying(false);
+                });
         }
-        setIsPlaying(!isPlaying);
     };
 
     return (

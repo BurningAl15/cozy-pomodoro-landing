@@ -10,6 +10,7 @@ import 'swiper/css/effect-cards';
 
 import StoreButton from './StoreButton';
 import {
+    Sparkles,
     Palette,
     Wind,
     Box,
@@ -211,6 +212,47 @@ export default function ThemeStore() {
                         {packThemes.pack04.map((theme, i) => (
                             <div key={i} className="glass-badge" style={{ padding: '4px', borderRadius: '8px', background: 'rgba(255,255,255,0.1)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.1)' }}>
                                 <img src={`assets/${theme.img}`} alt={theme.name} title={theme.name} loading="lazy" width={69} height={144} style={{ width: '100%', height: 'auto', borderRadius: '4px', display: 'block' }} />
+                            </div>
+                        ))}
+                    </div>
+                </div>
+
+                {/* Pack 05: Anime Lo-Fi Featured Card */}
+                <div
+                    className="pricing-card"
+                    style={{
+                        border: '2px solid var(--primary-color)',
+                        background: 'var(--surface-color)',
+                        position: 'relative',
+                        overflow: 'hidden',
+                    }}
+                >
+                    <div className="card-header">
+                        <div className="step-icon" style={{
+                            margin: '0 auto 1.5rem',
+                            background: 'var(--secondary-color)',
+                            color: 'var(--primary-color)'
+                        }}>
+                            <Sparkles size={28} />
+                        </div>
+                        <h3 style={{ fontSize: '1.25rem', marginBottom: '8px', color: 'var(--text-main)' }}>Anime Lo-Fi Pack</h3>
+                    </div>
+                    <p style={{ color: 'var(--primary-color)', fontWeight: 600, fontSize: '0.9rem', marginBottom: '1rem' }}>
+                        4 Painterly Scenes · 3-Day Free Trial
+                    </p>
+                    <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
+                        Tokyo Midnight Desk, Kyoto Sakura Cafe, Starlight Train &amp; Rainy Bookshop — with animated rain, petals, stars &amp; fireflies.
+                    </p>
+
+                    <div className="pack-contents-mini" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '8px' }}>
+                        {[
+                            { name: 'Tokyo Midnight Desk', img: '/assets/anime_lofi/tokyo_midnight_desk.jpg' },
+                            { name: 'Kyoto Sakura Cafe', img: '/assets/anime_lofi/kyoto_sakura_cafe.jpg' },
+                            { name: 'Starlight Train Cabin', img: '/assets/anime_lofi/starlight_train_cabin.jpg' },
+                            { name: 'Rainy Bookshop Nook', img: '/assets/anime_lofi/rainy_bookshop_nook.jpg' },
+                        ].map((theme, i) => (
+                            <div key={i} className="glass-badge" style={{ padding: '4px', borderRadius: '8px', background: 'rgba(255,255,255,0.1)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.1)' }}>
+                                <img src={theme.img} alt={theme.name} title={theme.name} loading="lazy" width={120} height={120} style={{ width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', borderRadius: '6px', display: 'block' }} />
                             </div>
                         ))}
                     </div>

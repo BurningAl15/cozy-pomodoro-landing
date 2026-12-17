@@ -1111,6 +1111,10 @@ ul {
   /* Better Player for Mobile */
   /* Player at the end of content instead of floating */
   /* PLAYER DOCKED TO BOTTOM */
+  body {
+    padding-bottom: 84px;
+  }
+
   .radio-widget {
     position: fixed !important;
     bottom: 0 !important;
