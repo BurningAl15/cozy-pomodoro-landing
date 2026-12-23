@@ -123,29 +123,29 @@ export default function StudioApps() {
                         <h3 style={{ fontSize: '1.3rem', marginBottom: '0.5rem' }}>{app.name}</h3>
                         <p style={{ flexGrow: 1 }}>{app.desc}</p>
                         
-                        <div style={{ display: 'flex', gap: '8px', marginTop: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+                        <div style={{ display: 'flex', gap: '10px', marginTop: '1rem', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center' }}>
                             {appLinks[app.id]?.android && (
-                                <a 
-                                    href={appLinks[app.id].android as string} 
-                                    target="_blank" 
+                                <a
+                                    href={appLinks[app.id].android as string}
+                                    target="_blank"
                                     rel="noopener noreferrer"
-                                    style={{ transition: 'transform 0.2s ease' }}
+                                    style={{ display: 'inline-flex', alignItems: 'center', transition: 'transform 0.2s ease' }}
                                     onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
                                     onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}
                                 >
-                                    <img src="/assets/google-play-badge.png" alt="Get it on Google Play" style={{ height: '36px', width: 'auto' }} />
+                                    <img src="/assets/google-play-badge.png" alt={`Get ${app.name} on Google Play`} style={{ height: '38px', width: 'auto' }} />
                                 </a>
                             )}
                             {appLinks[app.id]?.ios && (
-                                <a 
-                                    href={appLinks[app.id].ios as string} 
-                                    target="_blank" 
+                                <a
+                                    href={appLinks[app.id].ios as string}
+                                    target="_blank"
                                     rel="noopener noreferrer"
-                                    style={{ transition: 'transform 0.2s ease' }}
+                                    style={{ display: 'inline-flex', alignItems: 'center', transition: 'transform 0.2s ease' }}
                                     onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
                                     onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}
                                 >
-                                    <img src="/assets/app-store-badge.svg" alt="Download on the App Store" style={{ height: '26px', width: 'auto', marginTop: '5px' }} />
+                                    <img src="/assets/app-store-badge.svg" alt={`Download ${app.name} on the App Store`} style={{ height: '32px', width: 'auto' }} />
                                 </a>
                             )}
                         </div>

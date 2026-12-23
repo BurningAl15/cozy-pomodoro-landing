@@ -29,9 +29,9 @@ const fallbackApps: Record<string, RegistryApp> = {
     },
     noxNotes: {
         enabled: true,
-        iosStatus: 'pending_review',
+        iosStatus: 'live',
         androidStatus: 'live',
-        iosUrl: null,
+        iosUrl: 'https://apps.apple.com/app/id6787923043',
         androidUrl: 'https://play.google.com/store/apps/details?id=com.fatcatgamestudio.noxnotes',
         webUrl: 'https://noxnotes-landing.vercel.app/',
     },
@@ -68,8 +68,8 @@ export function useStoreLinks(appId: string) {
                 if (!mounted) return;
                 const app = registry.apps?.[appId] || fallbackApps[appId];
                 setLinks({
-                    ios: pickStoreUrl(app, 'ios'),
-                    android: pickStoreUrl(app, 'android'),
+                    ios: pickStoreUrl(app, 'ios') || pickStoreUrl(fallbackApps[appId], 'ios'),
+                    android: pickStoreUrl(app, 'android') || pickStoreUrl(fallbackApps[appId], 'android'),
                 });
             } catch {
                 // Keep the bundled links if the central feed is unavailable.

@@ -16,8 +16,9 @@ const SOFTWARE_APP_JSON_LD = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
     name: 'Cozy Pomodoro: Focus Timer',
+    softwareVersion: '1.5.4',
     applicationCategory: 'ProductivityApplication',
-    operatingSystem: 'iOS, Android',
+    operatingSystem: 'iOS, Android, macOS',
     url: SITE_URL,
     image: OG_IMAGE,
     description:

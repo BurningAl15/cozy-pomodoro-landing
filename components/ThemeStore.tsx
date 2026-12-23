@@ -19,32 +19,44 @@ import {
     Maximize2
 } from 'lucide-react';
 
-const themePacks = {
+type CarouselItem = {
+    src: string;
+    alt: string;
+};
+
+const themePacks: Record<'pack01' | 'pack02' | 'pack03' | 'pack04' | 'pack05', CarouselItem[]> = {
     "pack01": [
-        "golden_hour_marketing-carousel.webp",
-        "neon_city_marketing-carousel.webp",
-        "cosmic_vibe_marketing-carousel.webp",
-        "sakura_season_marketing-carousel.webp"
+        { src: "assets/carousel/golden_hour_marketing-carousel.webp", alt: "Golden Hour warm sunset Pomodoro theme" },
+        { src: "assets/carousel/neon_city_marketing-carousel.webp", alt: "Neon City cyberpunk Pomodoro theme" },
+        { src: "assets/carousel/cosmic_vibe_marketing-carousel.webp", alt: "Cosmic Vibe starry night Pomodoro theme" },
+        { src: "assets/carousel/sakura_season_marketing-carousel.webp", alt: "Sakura Season cherry blossom Pomodoro theme" }
     ],
     "pack02": [
-        "city_lights_marketing-carousel.webp",
-        "spring_marketing-carousel.webp",
-        "calm_lake_marketing-carousel.webp"
+        { src: "assets/carousel/city_lights_marketing-carousel.webp", alt: "City Lights night skyline Pomodoro theme" },
+        { src: "assets/carousel/spring_marketing-carousel.webp", alt: "Spring Meadow cozy nature Pomodoro theme" },
+        { src: "assets/carousel/calm_lake_marketing-carousel.webp", alt: "Calm Lake peaceful waters Pomodoro theme" }
     ],
     "pack03": [
-        "alpine_marketing-carousel.webp",
-        "sunny_day_marketing-carousel.webp",
-        "winter_home_marketing-carousel.webp"
+        { src: "assets/carousel/alpine_marketing-carousel.webp", alt: "Alpine Peaks mountain study Pomodoro theme" },
+        { src: "assets/carousel/sunny_day_marketing-carousel.webp", alt: "Sunny Day sunlit room Pomodoro theme" },
+        { src: "assets/carousel/winter_home_marketing-carousel.webp", alt: "Winter Lodge snowy cabin Pomodoro theme" }
     ],
     "pack04": [
-        "royal_library_marketing-carousel.webp",
-        "forest_house_marketing-carousel.webp",
-        "secret_garden_marketing-carousel.webp",
-        "sakura_garden_marketing-carousel.webp"
+        { src: "assets/carousel/royal_library_marketing-carousel.webp", alt: "Royal Library classic study Pomodoro theme" },
+        { src: "assets/carousel/forest_house_marketing-carousel.webp", alt: "Forest Cabin cozy woodland Pomodoro theme" },
+        { src: "assets/carousel/secret_garden_marketing-carousel.webp", alt: "Secret Garden botanical Pomodoro theme" },
+        { src: "assets/carousel/sakura_garden_marketing-carousel.webp", alt: "Sakura Garden Japanese blossoms Pomodoro theme" }
+    ],
+    "pack05": [
+        { src: "/assets/anime_lofi/tokyo_midnight_desk.jpg", alt: "Tokyo Midnight anime lofi Pomodoro theme" },
+        { src: "/assets/anime_lofi/kyoto_sakura_cafe.jpg", alt: "Kyoto Cafe anime lofi Pomodoro theme" },
+        { src: "/assets/anime_lofi/starlight_train_cabin.jpg", alt: "Starry Train anime lofi Pomodoro theme" },
+        { src: "/assets/anime_lofi/rainy_bookshop_nook.jpg", alt: "Rainy Bookshop anime lofi Pomodoro theme" }
     ]
 };
 
-const allThemes = [
+const allThemes: CarouselItem[] = [
+    ...themePacks.pack05,
     ...themePacks.pack01,
     ...themePacks.pack02,
     ...themePacks.pack03,
@@ -219,12 +231,17 @@ export default function ThemeStore() {
 
                 {/* Pack 05: Anime Lo-Fi Featured Card */}
                 <div
-                    className="pricing-card"
+                    className={`pricing-card ${selectedPack === 'pack05' ? 'featured-border' : ''}`}
+                    onClick={() => {
+                        setSelectedPack('pack05');
+                        setIsLightboxOpen(true);
+                    }}
                     style={{
                         border: '2px solid var(--primary-color)',
                         background: 'var(--surface-color)',
                         position: 'relative',
                         overflow: 'hidden',
+                        cursor: 'pointer',
                     }}
                 >
                     <div className="card-header">
@@ -235,21 +252,21 @@ export default function ThemeStore() {
                         }}>
                             <Sparkles size={28} />
                         </div>
-                        <h3 style={{ fontSize: '1.25rem', marginBottom: '8px', color: 'var(--text-main)' }}>Anime Lo-Fi Pack</h3>
+                        <h3 style={{ fontSize: '1.25rem', marginBottom: '8px', color: 'var(--text-main)' }}>Anime Lo-Fi Collection</h3>
                     </div>
                     <p style={{ color: 'var(--primary-color)', fontWeight: 600, fontSize: '0.9rem', marginBottom: '1rem' }}>
                         4 Painterly Scenes · 3-Day Free Trial
                     </p>
                     <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
-                        Tokyo Midnight Desk, Kyoto Sakura Cafe, Starlight Train &amp; Rainy Bookshop — with animated rain, petals, stars &amp; fireflies.
+                        Tokyo Midnight, Kyoto Cafe, Starry Train &amp; Rainy Bookshop — with animated rain, petals, stars &amp; fireflies.
                     </p>
 
                     <div className="pack-contents-mini" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '8px' }}>
                         {[
-                            { name: 'Tokyo Midnight Desk', img: '/assets/anime_lofi/tokyo_midnight_desk.jpg' },
-                            { name: 'Kyoto Sakura Cafe', img: '/assets/anime_lofi/kyoto_sakura_cafe.jpg' },
-                            { name: 'Starlight Train Cabin', img: '/assets/anime_lofi/starlight_train_cabin.jpg' },
-                            { name: 'Rainy Bookshop Nook', img: '/assets/anime_lofi/rainy_bookshop_nook.jpg' },
+                            { name: 'Tokyo Midnight anime lofi Pomodoro theme', img: '/assets/anime_lofi/tokyo_midnight_desk.jpg' },
+                            { name: 'Kyoto Cafe anime lofi Pomodoro theme', img: '/assets/anime_lofi/kyoto_sakura_cafe.jpg' },
+                            { name: 'Starry Train anime lofi Pomodoro theme', img: '/assets/anime_lofi/starlight_train_cabin.jpg' },
+                            { name: 'Rainy Bookshop anime lofi Pomodoro theme', img: '/assets/anime_lofi/rainy_bookshop_nook.jpg' },
                         ].map((theme, i) => (
                             <div key={i} className="glass-badge" style={{ padding: '4px', borderRadius: '8px', background: 'rgba(255,255,255,0.1)', backdropFilter: 'blur(10px)', border: '1px solid rgba(255,255,255,0.1)' }}>
                                 <img src={theme.img} alt={theme.name} title={theme.name} loading="lazy" width={120} height={120} style={{ width: '100%', aspectRatio: '1 / 1', objectFit: 'cover', borderRadius: '6px', display: 'block' }} />
@@ -288,10 +305,10 @@ export default function ThemeStore() {
                             disableOnInteraction: false,
                         }}
                     >
-                        {allThemes.map((img, index) => (
+                        {allThemes.map((item, index) => (
                             <SwiperSlide key={index}>
                                 <div style={{ position: 'relative' }}>
-                                    <img src={`assets/carousel/${img}`} alt={`Theme Preview ${index}`} loading="lazy" width={372} height={372} style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-lg)' }} />
+                                    <img src={item.src} alt={item.alt} loading="lazy" width={372} height={372} style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-lg)' }} />
                                 </div>
                             </SwiperSlide>
                         ))}
@@ -325,16 +342,16 @@ export default function ThemeStore() {
                                 loop={true}
                                 autoplay={{ delay: 3000 }}
                             >
-                                {themePacks[selectedPack].map((img: string, index: number) => (
+                                {themePacks[selectedPack].map((item: CarouselItem, index: number) => (
                                     <SwiperSlide key={index}>
-                                        <img src={`assets/carousel/${img}`} alt={`Large Preview ${index}`} />
+                                        <img src={item.src} alt={item.alt} />
                                     </SwiperSlide>
                                 ))}
                             </Swiper>
                         </div>
                         <div className="lightbox-info">
-                            <h3>{t(`card${selectedPack.toString().slice(-1)}_title`)}</h3>
-                            <p>{t(`card${selectedPack.toString().slice(-1)}_desc`)}</p>
+                            <h3>{selectedPack === 'pack05' ? 'Anime Lo-Fi Collection' : t(`card${selectedPack.toString().slice(-1)}_title`)}</h3>
+                            <p>{selectedPack === 'pack05' ? 'Tokyo Midnight, Kyoto Cafe, Starry Train & Rainy Bookshop.' : t(`card${selectedPack.toString().slice(-1)}_desc`)}</p>
                         </div>
                     </div>
                 </div>
