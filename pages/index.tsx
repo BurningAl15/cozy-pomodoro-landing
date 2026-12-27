@@ -2,6 +2,7 @@ import Head from "next/head";
 import Layout from "@/components/Layout";
 import Hero from "@/components/Hero";
 import ReleaseNotes from "@/components/ReleaseNotes";
+import BrowserExtension from "@/components/BrowserExtension";
 import Features from "@/components/Features";
 import ThemeStore from "@/components/ThemeStore";
 import StudioApps from "@/components/StudioApps";
@@ -16,6 +17,7 @@ export default function Home() {
     <Layout title={t('meta_title')} description={t('meta_desc')}>
       <Hero />
       <ReleaseNotes />
+      <BrowserExtension />
       <Features />
       <ThemeStore />
       <StudioApps />

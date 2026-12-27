@@ -24,6 +24,8 @@ Cozy Pomodoro 1.5.0 is publicly available on Android and iOS, as confirmed by th
 
 Version 1.5.0 includes iOS Live Activities and home-screen widgets for Android and iOS, along with iOS focus-music resume behavior and Android widget reliability fixes. Before changing public availability claims, confirm them with the owner; do not reuse this README's former internal-testing status.
 
+Browser extension: the homepage says "coming soon to Microsoft Edge". When the Edge Add-ons listing is public, set `EDGE_ADDON_URL` in `locales/extensionContent.ts` and the badge becomes a download link. The "Cozy Pomodoro" already on the Chrome Web Store belongs to another developer; do not link it.
+
 ## Pages
 
 | Route | Description |
