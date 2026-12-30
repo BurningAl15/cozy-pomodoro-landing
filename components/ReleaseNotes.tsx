@@ -2,17 +2,17 @@ import React from 'react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
-import { releaseNotes154 } from '@/locales/productContent';
+import { releaseNotes155 } from '@/locales/productContent';
 
 export default function ReleaseNotes() {
-    const { t, language } = useLanguage();
-    const release = releaseNotes154[language];
+    const { language } = useLanguage();
+    const release = releaseNotes155[language];
     const [isOpen, setIsOpen] = React.useState<boolean>(true);
 
     return (
         <section className="section container release-notes-section" style={{ paddingTop: 0, paddingBottom: '3rem' }}>
             <div className="reveal active" style={{ maxWidth: '650px', margin: '0 auto' }}>
-                {/* v1.5.4 Section */}
+                {/* v1.5.5 Section */}
                 <div className="release-card">
                     <motion.div
                         className={`release-header ${isOpen ? 'active' : ''}`}
@@ -23,7 +23,7 @@ export default function ReleaseNotes() {
                         <div className="release-title">
                             <span className="release-emoji">✨</span>
                             <span className="release-title-text">{release.title}</span>
-                            <span className="version-badge primary">{t('version_badge')}</span>
+                            <span className="version-badge primary">iOS / Android</span>
                         </div>
                         <motion.div
                             animate={{ rotate: isOpen ? 180 : 0 }}

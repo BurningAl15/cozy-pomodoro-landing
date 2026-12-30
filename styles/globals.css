@@ -1708,3 +1708,8 @@ ul {
     /* 2x2 grid on mobile */
   }
 }
+@media (max-width: 560px) {
+  .release-header .release-title { flex-wrap: wrap; gap: 8px; }
+  .release-title .version-badge { margin: 0; white-space: nowrap; }
+  .release-title .release-emoji { display: none; }
+}

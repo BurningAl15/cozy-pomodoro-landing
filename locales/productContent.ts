@@ -11,79 +11,77 @@ export const priceDisclosure: Record<SiteLocale, string> = {
     ko: '개별 테마, 팩 및 선택형 Cozy Pass 제공 — 지역별 가격은 App Store 또는 Google Play에서 확인하세요.',
 };
 
-export const releaseNotes154: Record<SiteLocale, { title: string; items: string[] }> = {
+export const releaseNotes155: Record<SiteLocale, { title: string; items: string[] }> = {
     en: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'New Anime Lo-Fi collection: Tokyo Midnight, Kyoto Cafe, Starry Train & Rainy Bookshop — available individually, as a pack, or with optional Cozy Pass.',
-            'Available across iOS, Android & macOS with cloud sync, Lock Screen Live Activities, and home screen widgets.',
-            'Full support for 8 languages: English, Spanish, French, German, Italian, Portuguese, Japanese & Korean.',
-            'Dual audio mixer (Lo-Fi radio + independent ambient rain, fireplace & wind) plus a 3-day free trial on your chosen premium theme.',
+            "Music resumes where you left off after closing the app. You can also start it over.",
+            "Pick a scene and a rhythm to get started. Settings are easier to read.",
+            "Report problems or suggest ideas in Settings.",
+            "Fixes for the timer, alarm and ambient sounds.",
         ],
     },
     es: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'Nueva colección Anime Lo-Fi: Tokyo Midnight, Kyoto Cafe, Starry Train y Rainy Bookshop — disponible individualmente, en pack o con Cozy Pass opcional.',
-            'Disponible en iOS, Android y macOS con sincronización en la nube, Live Activities en pantalla bloqueada y widgets.',
-            'Soporte completo en 8 idiomas: español, inglés, francés, alemán, italiano, portugués, japonés y coreano.',
-            'Mezclador de audio dual (radio Lo-Fi + lluvia, chimenea y viento independientes) y prueba gratis de 3 días en el tema premium que elijas.',
+            "La música sigue donde la dejaste al cerrar la app. También puedes reiniciarla.",
+            "Elige una escena y un ritmo para empezar. Los ajustes son más fáciles de leer.",
+            "Puedes informar de problemas o proponer ideas desde Ajustes.",
+            "Correcciones del temporizador, la alarma y los sonidos ambientales.",
         ],
     },
     fr: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'Nouvelle collection Anime Lo-Fi : Tokyo Midnight, Kyoto Cafe, Starry Train et Rainy Bookshop — disponible à l’unité, en pack ou avec Cozy Pass en option.',
-            'Disponible sur iOS, Android et macOS avec synchronisation cloud, Live Activities sur l’écran verrouillé et widgets.',
-            'Prise en charge complète de 8 langues : français, anglais, espagnol, allemand, italien, portugais, japonais et coréen.',
-            'Mixeur audio double (radio Lo-Fi + pluie, cheminée et vent indépendants) et essai gratuit de 3 jours sur un thème premium.',
+            "La musique reprend où vous l’aviez laissée, même après la fermeture de l’app. Vous pouvez aussi la relancer.",
+            "Choisissez une scène et un rythme pour commencer. Les réglages sont plus lisibles.",
+            "Signalez un problème ou proposez une idée dans les réglages.",
+            "Corrections du minuteur, de l’alarme et des sons d’ambiance.",
         ],
     },
     de: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'Neue Anime-Lo-Fi-Kollektion: Tokyo Midnight, Kyoto Cafe, Starry Train & Rainy Bookshop — einzeln, im Paket oder mit optionalem Cozy Pass.',
-            'Verfügbar für iOS, Android & macOS mit Cloud-Sync, Sperrbildschirm-Live-Activities und Startbildschirm-Widgets.',
-            'Volle Unterstützung für 8 Sprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Japanisch & Koreanisch.',
-            'Dual-Audiomixer (Lo-Fi-Radio + unabhängiger Regen, Kamin & Wind) sowie 3 Tage kostenloser Test für dein Wunsch-Theme.',
+            "Die Musik läuft nach dem Schließen an derselben Stelle weiter. Du kannst sie auch neu starten.",
+            "Wähle eine Szene und einen Rhythmus zum Starten. Die Einstellungen sind übersichtlicher.",
+            "Melde Probleme oder schlage Ideen in den Einstellungen vor.",
+            "Fehler bei Timer, Alarm und Umgebungsgeräuschen behoben.",
         ],
     },
     it: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'Nuova collezione Anime Lo-Fi: Tokyo Midnight, Kyoto Cafe, Starry Train e Rainy Bookshop — disponibile singolarmente, in pacchetto o con Cozy Pass opzionale.',
-            'Disponibile su iOS, Android e macOS con sincronizzazione cloud, Live Activities su schermata di blocco e widget.',
-            'Supporto completo per 8 lingue: italiano, inglese, spagnolo, francese, tedesco, portoghese, giapponese e coreano.',
-            'Mixer audio doppio (radio Lo-Fi + pioggia, camino e vento indipendenti) e prova gratuita di 3 giorni su un tema premium.',
+            "La musica riprende da dove eri rimasto anche dopo la chiusura dell’app. Puoi anche riavviarla.",
+            "Scegli una scena e un ritmo per iniziare. Le impostazioni sono più leggibili.",
+            "Segnala problemi o proponi idee nelle impostazioni.",
+            "Correzioni per timer, sveglia e suoni ambientali.",
         ],
     },
     pt: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            'Nova coleção Anime Lo-Fi: Tokyo Midnight, Kyoto Cafe, Starry Train e Rainy Bookshop — disponível individualmente, em pacote ou com Cozy Pass opcional.',
-            'Disponível para iOS, Android e macOS com sincronização na nuvem, Live Activities na tela bloqueada e widgets.',
-            'Suporte completo a 8 idiomas: português, inglês, espanhol, francês, alemão, italiano, japonês e coreano.',
-            'Mixer de áudio duplo (rádio Lo-Fi + chuva, lareira e vento independentes) e teste grátis de 3 dias no tema premium que escolher.',
+            "A música continua de onde parou após fechar o app. Você também pode reiniciá-la.",
+            "Escolha uma cena e um ritmo para começar. Os ajustes ficaram mais claros.",
+            "Relate problemas ou sugira ideias nos ajustes.",
+            "Correções no temporizador, alarme e sons ambientes.",
         ],
     },
     ja: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            '新コレクション「Anime Lo-Fi」登場：Tokyo Midnight、Kyoto Cafe、Starry Train、Rainy Bookshop（個別購入・パック・任意のCozy Pass対応）。',
-            'iOS、Android、macOSに対応。クラウド同期、ロック画面のLive Activities、ホーム画面ウィジェットを搭載。',
-            '8言語に完全対応：日本語、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、韓国語。',
-            'デュアルオーディオミキサー（Lo-Fiラジオ＋雨・暖炉・風の環境音）とプレミアムテーマ3日間無料体験。',
+            "アプリを閉じても続きから音楽を再生できます。最初からの再生も選べます。",
+            "シーンとリズムを選ぶだけで始められます。設定も見やすくなりました。",
+            "設定から問題の報告やアイデアの提案ができます。",
+            "タイマー、アラーム、環境音の不具合を修正しました。",
         ],
     },
     ko: {
-        title: 'Cozy Pomodoro 1.5.4',
+        title: 'Cozy Pomodoro 1.5.5',
         items: [
-            '신규 Anime Lo-Fi 컬렉션: Tokyo Midnight, Kyoto Cafe, Starry Train, Rainy Bookshop — 개별 구매, 팩 또는 선택형 Cozy Pass로 이용 가능.',
-            'iOS, Android 및 macOS 지원 — 클라우드 동기화, 잠금 화면 Live Activities, 홈 화면 위젯 제공.',
-            '8개 언어 완벽 지원: 한국어, 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 일본어.',
-            '듀얼 오디오 믹서(Lo-Fi 라디오 + 독립적인 빗소리·벽난로·바람 소리) 및 프리미엄 테마 3일 무료 체험.',
+            "앱을 닫아도 음악이 멈춘 곳부터 이어집니다. 처음부터 다시 들을 수도 있습니다.",
+            "장면과 리듬을 선택해 바로 시작하세요. 설정도 더 읽기 쉬워졌습니다.",
+            "설정에서 문제를 신고하거나 아이디어를 제안할 수 있습니다.",
+            "타이머, 알람 및 환경음 오류를 수정했습니다.",
         ],
     },
 };
-
-export const releaseNotes150 = releaseNotes154;
